@@ -104,6 +104,14 @@ VidyaSetu-main/
 
 Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) for the recommended workflow and ideas for helping the project grow.
 
+### 5 Easy Ways to Contribute
+
+1. Improve the landing page design and overall user experience.
+2. Add or refine features in Class Catcher, Blind Spot, or MultiGuru.
+3. Fix bugs and improve performance in the frontend or backend services.
+4. Improve documentation, setup instructions, and example workflows.
+5. Help with accessibility improvements for students and teachers.
+
 ## 📝 License
 
 This project is currently maintained for educational and community use. Please contact the maintainers before using it in commercial products.

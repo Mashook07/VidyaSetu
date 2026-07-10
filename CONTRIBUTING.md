@@ -28,11 +28,13 @@ You can help by:
 
 ## Suggested Areas
 
-- Better onboarding for new users
-- Improved accessibility support
-- Performance optimization
-- New AI features for classroom use
-- Cleaner documentation and examples
+Here are five concrete ways you can contribute right away:
+
+1. Improve the landing page design and navigation.
+2. Add or refine features in Class Catcher, Blind Spot, or MultiGuru.
+3. Fix bugs and improve performance across the app.
+4. Enhance documentation, onboarding, and setup guides.
+5. Strengthen accessibility support for inclusive learning experiences.
 
 ## Code Style
 
